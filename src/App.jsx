@@ -6,7 +6,8 @@ import Cart from "./Components/Cart";
 
 const App = () => {
   const [isCartOpen, setIsCartOpen] = useState(false);
-
+  const [cartItems, setCartItems] = useState([]);
+  
   const products = [
     {
       id: 1,
@@ -282,11 +283,11 @@ const App = () => {
 
   return (
     <div className="bg-gray-950 min-h-screen flex flex-col gap-4 p-3">
-      <Navbar />
+      <Navbar setIsCartOpen={setIsCartOpen}/>
 
       {isCartOpen ? (
         <div>
-          <Cart />
+          <Cart cartItems={cartItems} setCartItems={setCartItems}/>
         </div>
       ) : (
         <div className="grid grid-cols-5 gap-4">
@@ -296,9 +297,6 @@ const App = () => {
         </div>
       )}
 
-      <div>
-        <Cart />
-      </div>
     </div>
   );
 };

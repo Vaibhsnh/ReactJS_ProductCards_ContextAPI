@@ -1,15 +1,19 @@
 import React from 'react'
 
-const Navbar = () => {
+const Navbar = ({setIsCartOpen}) => {
   return (
     <div className='flex w-full justify-between items-center px-6 bg-gray-900 text-white sticky top-0 z-50 '>
       <div>
         <img className='h-15 ' src="https://cdn-icons-png.flaticon.com/128/2445/2445037.png" alt="Logo" />
       </div>
 
-      <div className='flex gap-20 font-semibold text-xl'>
-        <p>Home</p>
-        <p>Cart</p>
+      <div className='flex gap-20 font-bold text-xl'>
+        <p className="cursor-pointer transition-colors hover:text-indigo-400"onClick={()=>{
+            setIsCartOpen(false)
+        }}>Home</p>
+        <p className="cursor-pointer transition-colors hover:text-indigo-400"onClick={()=>{
+            setIsCartOpen(true);
+        }}>Cart</p>
       </div>
 
       <div>
