@@ -1,19 +1,11 @@
-
 import React from "react";
-import {
-  ShoppingCart,
-  Star,
-  Heart,
-  ArrowUpRight,
-} from "lucide-react";
+import { ShoppingCart, Star, Heart, ArrowUpRight } from "lucide-react";
 
-const ProductCard = ({ products }) => {
+const ProductCard = ({ products, handleAddToCart }) => {
   return (
     <div className="group relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-[#171923] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-indigo-500/40 hover:shadow-2xl hover:shadow-indigo-500/10">
-
       {/* Image Section */}
       <div className="relative flex h-64 items-center justify-center bg-[#202330] p-8">
-
         {/* Category */}
         <span className="absolute left-4 top-4 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium capitalize text-gray-300 backdrop-blur-md">
           {products.category}
@@ -39,7 +31,6 @@ const ProductCard = ({ products }) => {
 
       {/* Product Details */}
       <div className="p-5">
-
         {/* Rating */}
         <div className="mb-3 flex items-center gap-2">
           <div className="flex items-center gap-1 text-amber-400">
@@ -66,19 +57,18 @@ const ProductCard = ({ products }) => {
 
         {/* Price & Button */}
         <div className="flex items-center justify-between border-t border-white/10 pt-4">
-
           <div>
             <p className="text-xs text-gray-500">Price</p>
-            <h3 className="text-2xl font-bold text-white">
-              ${products.price}
-            </h3>
+            <h3 className="text-2xl font-bold text-white">${products.price}</h3>
           </div>
 
-          <button className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95">
+          <button
+            onClick={()=>handleAddToCart(products)}
+            className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95"
+          >
             <ShoppingCart size={17} />
             Add to cart
           </button>
-
         </div>
       </div>
     </div>
