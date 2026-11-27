@@ -2,7 +2,7 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div className='flex w-full justify-between items-center px-6 bg-gray-900 text-white fixed'>
+    <div className='flex w-full justify-between items-center px-6 bg-gray-900 text-white sticky top-0 z-50 '>
       <div>
         <img className='h-15 ' src="https://cdn-icons-png.flaticon.com/128/2445/2445037.png" alt="Logo" />
       </div>
