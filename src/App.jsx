@@ -313,7 +313,7 @@ const App = () => {
                 key={val.id}
                 products={val}
                 handleAddToCart={handleAddToCart}
-                setCartItems={setCartItems}
+                setIsCartOpen={setIsCartOpen}
               />
             );
           })}
