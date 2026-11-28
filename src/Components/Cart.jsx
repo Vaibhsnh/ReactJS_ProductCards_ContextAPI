@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useContext } from "react";
 import {
   ShoppingBag,
   ArrowLeft,
@@ -9,8 +9,11 @@ import {
   ArrowRight,
   ShoppingCart,
 } from "lucide-react";
+import { MyShop } from "../MyContext";
 
-const Cart = ({ cartItems, setCartItems }) => {
+const Cart = () => {
+
+  let { cartItems, setCartItems }=useContext(MyShop);
 
   // Increase quantity
   const increaseQuantity = (id) => {

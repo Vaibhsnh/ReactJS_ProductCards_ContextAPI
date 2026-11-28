@@ -1,7 +1,9 @@
-import React from "react";
+import React, { useContext } from "react";
 import { ShoppingCart, Star, Heart, ArrowUpRight } from "lucide-react";
+import { MyShop } from "../MyContext";
 
-const ProductCard = ({ products, handleAddToCart, setIsCartOpen }) => {
+const ProductCard = ({ products, handleAddToCart }) => {
+  let { setIsCartOpen } = useContext(MyShop);
   return (
     <div className="group relative w-full max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-[#171923] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-indigo-500/40 hover:shadow-2xl hover:shadow-indigo-500/10">
       {/* Image Section */}
@@ -67,7 +69,7 @@ const ProductCard = ({ products, handleAddToCart, setIsCartOpen }) => {
               handleAddToCart(products);
               setIsCartOpen(true);
             }}
-            className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95"
+            className="flex cursor-pointer items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95"
           >
             <ShoppingCart size={17} />
             Add to cart
