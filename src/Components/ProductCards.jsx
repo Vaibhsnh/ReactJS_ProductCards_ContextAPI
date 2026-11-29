@@ -69,7 +69,7 @@ const ProductCard = ({ products, handleAddToCart }) => {
               handleAddToCart(products);
               setIsCartOpen(true);
             }}
-            className="flex cursor-pointer items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95"
+            className="flex cursor-pointer cditems-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-500 active:scale-95"
           >
             <ShoppingCart size={17} />
             Add to cart

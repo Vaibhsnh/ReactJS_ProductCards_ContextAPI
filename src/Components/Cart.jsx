@@ -164,7 +164,7 @@ const Cart = () => {
 
                     <button
                       onClick={() => removeItem(item.id)}
-                      className="flex items-center gap-2 text-xs text-gray-500 transition hover:text-red-400"
+                      className="flex cursor-pointer items-center gap-2 text-xs text-gray-500 transition hover:text-red-400"
                     >
                       <Trash2 size={15} />
                       Remove
@@ -235,7 +235,7 @@ const Cart = () => {
 
               {/* Checkout */}
               <button
-                className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 py-4 font-semibold text-white transition hover:bg-indigo-500 active:scale-[0.98]"
+                className="mt-6 cursor-pointer flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 py-4 font-semibold text-white transition hover:bg-indigo-500 active:scale-[0.98]"
               >
                 Proceed to Checkout
                 <ArrowRight size={18} />
