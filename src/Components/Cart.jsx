@@ -144,7 +144,7 @@ const Cart = () => {
 
                       <button
                         onClick={() => decreaseQuantity(item.id)}
-                        className="text-gray-400 transition hover:text-white"
+                        className="text-gray-400 cursor-pointer transition hover:text-white"
                       >
                         <Minus size={16} />
                       </button>
@@ -155,7 +155,7 @@ const Cart = () => {
 
                       <button
                         onClick={() => increaseQuantity(item.id)}
-                        className="text-gray-400 transition hover:text-white"
+                        className="text-gray-400 cursor-pointer transition hover:text-white"
                       >
                         <Plus size={16} />
                       </button>
