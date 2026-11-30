@@ -11,7 +11,8 @@ const App = () => {
   console.log(products);
   let { cartItems, setCartItems, isCartOpen } = useContext(MyShop);
 
-  const fetchUsers = async () => {
+  useEffect(()=>{
+    const fetchUsers = async () => {
     try {
       const response = await axios.get("https://fakestoreapi.com/products");
       setProducts(response.data);
@@ -19,7 +20,10 @@ const App = () => {
       alert(err.message);
     }
   };
-fetchUsers();
+fetchUsers()
+
+  },[])
+
   const handleAddToCart = (product) => {
     const existingProduct = cartItems.find((item) => item.id === product.id);
 
